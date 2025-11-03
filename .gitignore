@@ -1,0 +1,40 @@
+# Arduino IDE
+*.hex
+*.elf
+*.eep
+*.bin
+*.with_bootloader.bin
+build/
+.arduino/
+
+# PlatformIO
+.pio/
+.vscode/
+.clang_complete
+.gcc-flags.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+*.swp
+*.swo
+*~
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Build artifacts
+*.o
+*.d
+*.a
+
+# Compiled binaries
+*.hex
+*.bin
+
